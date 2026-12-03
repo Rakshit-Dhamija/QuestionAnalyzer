@@ -80,7 +80,7 @@ page = st.sidebar.radio(
         "📄 Step 1: OCR Extraction",
         "🧠 Step 2: Train Model",
         "📊 Step 3: Analyze & Results",
-        "🎯 Step 4: Model Accuracy",
+        # "🎯 Step 4: Model Accuracy",
     ],
 )
 
@@ -94,7 +94,7 @@ s4 = "✅" if st.session_state.evaluation_results is not None else "⏳"
 st.sidebar.markdown(f"{s1} Step 1: OCR Extraction")
 st.sidebar.markdown(f"{s2} Step 2: Model Trained")
 st.sidebar.markdown(f"{s3} Step 3: Results Ready")
-st.sidebar.markdown(f"{s4} Step 4: Accuracy Checked")
+# st.sidebar.markdown(f"{s4} Step 4: Accuracy Checked")
 
 
 # ─────────────────────────────────────────────

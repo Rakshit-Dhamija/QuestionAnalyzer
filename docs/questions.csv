@@ -1,0 +1,9 @@
+﻿,question_id,Question Text
+0,Q1(a),"Differentiate between the following with suitable examples: .... i. Structures and Classes ii. Function overloading and function overriding iii. Public, private and Protected access specifiers iv. Selection statement and Iteration Statement"
+1,Q1(b),Write a C++ program that adds two 4 x 4 matrices.
+2,Q2(a),Explain the concept of Inheritance and its types with diagrammatic representation of all types. Write an appropriate code snippet for multiple inheritance.
+3,Q2(b),"Write a C++ class that includes member functions: to read time in seconds, convert in time format (HH:MM:SS) and prints the time in (HH:MM:SS) format."
+4,Q3,Illustrate the need of Friend Function in C++. Justify your answer with example that demonstrates the use of Friend Function.
+5,Q4(a),Describe briefly the various storage classes in C++.
+6,Q4(b),"Write a C++ program using the concept of File Handling, that reads and copies the contents of file ""Filel.txt"" and writes it in the file ""File2.txt""."
+7,Q5,Write short notes on with code examples: i. Copy Constructor ii. Destructor iii. Recursion iv. Standard streams in Files 1/0

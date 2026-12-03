@@ -1,0 +1,20 @@
+﻿,Chapter #,Chapter Name
+0,1,Getting Started
+1,2,Variables and Basic Types
+2,3,"Strings, Vectors, and Arrays"
+3,4,Expressions
+4,5,Statements
+5,6,Functions
+6,7,began our de
+7,8,The IO Library
+8,9,Sequential Containers
+9,10,"When we use container operations that add or remove elements, it is essential"
+10,11,"The container classes share a common interface, which each of the"
+11,12,Dynamic Memory
+12,13,Copy Control
+13,14,"looks at operator overloading, which allows operands"
+14,15,covers inheritance and dynamic binding. Along with
+15,16,covers function and class templates. Templates let us
+16,17,Specialized Library Facilities
+17,18,closes by looking at an important but infrequently
+18,19,covers several specialized tools and techniques that
