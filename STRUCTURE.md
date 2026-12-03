@@ -11,7 +11,7 @@ QuestionAnalyzer/
 │   ├── raw/                      # Raw input data
 │   └── processed/                # Processed data files (CSV, XLSX, TXT)
 │
-├── notebooks/                    # Jupyter notebooks for analysis
+├── first_iteration/              # First-iteration notebooks (legacy analysis)
 │   ├── Bert_mode.ipynb
 │   ├── data_manipulate.ipynb
 │   ├── extractQuestions.ipynb
@@ -42,7 +42,7 @@ QuestionAnalyzer/
 
 - **app/**: Contains all application code, main entry point, and configuration
 - **data/**: Stores all data (raw in `raw/`, processed in `processed/`)
-- **notebooks/**: Jupyter notebooks for exploratory data analysis and prototyping
+- **first_iteration/**: First-iteration notebooks for exploratory data analysis and prototyping
 - **static/**: CSS, JavaScript, and image files served to the frontend
 - **templates/**: HTML templates for the web application
 - **scripts/**: Reusable Python scripts for data processing and utilities

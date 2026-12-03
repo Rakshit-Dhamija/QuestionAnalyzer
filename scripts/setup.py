@@ -16,13 +16,8 @@ def create_directories():
         'data/raw',
         'data/processed',
         'data/models',
-        'notebooks',
-        'static/css',
-        'static/js',
-        'static/images',
-        'templates',
+        'first_iteration',
         'scripts',
-        'tests',
         'docs'
     ]
     
@@ -114,7 +109,6 @@ p.save_results_to_csv(r)
 
 For more details, see:
   • PIPELINE_README.md - Full documentation
-  • MIGRATION_GUIDE.md - Migration from old notebooks
   • scripts/pipeline_examples.py - Code examples
     """)
 

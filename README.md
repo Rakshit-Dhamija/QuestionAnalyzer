@@ -64,7 +64,7 @@ QuestionAnalyzer/
 │   ├── models/bert_model/    # Saved BERT model, tokenizer, label map
 │   └── cache/ocr/            # Cached OCR output (content-hashed)
 ├── docs/                     # Sample textbook/question-paper PDFs
-├── notebooks/                # Original exploratory notebooks (legacy)
+├── first_iteration/          # First-iteration exploratory notebooks (legacy)
 ├── scripts/
 │   └── pipeline_examples.py  # Four runnable usage examples
 ├── ocr_scans/                # Saved page images + raw text per OCR run
@@ -212,13 +212,11 @@ The image is based on `python:3.10` and starts the Streamlit server.
 | Inaccurate predictions | Train with more labeled data, or tune epochs/learning rate. |
 | Out of memory | Reduce `batch_size` or process fewer pages at once. |
 
-Additional notes are in [TROUBLESHOOTING_PADDLEOCR.md](file:///c:/Users/raksh/Documents/GitHub/QuestionAnalyzer/TROUBLESHOOTING_PADDLEOCR.md) and [USING_WITHOUT_OCR.md](file:///c:/Users/raksh/Documents/GitHub/QuestionAnalyzer/USING_WITHOUT_OCR.md).
-
 ---
 
-## 📓 Legacy Notebooks
+## 📓 First Iteration (Legacy Notebooks)
 
-The `notebooks/` folder holds the original exploratory work that the modular code now replaces:
+The `first_iteration/` folder holds the original exploratory work that the modular code now replaces:
 
 | Notebook | Replaced by |
 |----------|-------------|

@@ -2,14 +2,20 @@ FROM python:3.10
 
 WORKDIR /app
 
-# Copy project files into /app
+# Install dependencies first so this layer is cached across code changes
+COPY requirements.txt ./
+RUN pip install --upgrade pip && pip install --no-cache-dir -r requirements.txt
+
+# Copy the application code
 COPY . /app
 
-# Upgrade pip
-RUN pip install --upgrade pip
+# Streamlit default port (Render overrides this via $PORT)
+ENV PORT=8501
+EXPOSE 8501
 
-# Install dependencies
-RUN pip install -r requirements.txt
-
-# Run Streamlit (Render-compatible)
-CMD ["python", "-m", "streamlit", "run", "/web-app-new.py", "--server.port=$PORT", "--server.address=0.0.0.0"]
+# Run Streamlit (Render-compatible).
+# Shell form so $PORT is expanded; falls back to 8501 locally.
+CMD python -m streamlit run app/web-app-new.py \
+    --server.port=${PORT:-8501} \
+    --server.address=0.0.0.0 \
+    --server.headless=true

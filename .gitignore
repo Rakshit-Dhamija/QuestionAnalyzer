@@ -5,3 +5,7 @@
 /ocr_scans
 .venv
 .freebuff
+
+# Python build artifacts
+__pycache__/
+*.pyc

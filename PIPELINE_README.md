@@ -31,7 +31,7 @@ QuestionAnalyzer/
 │   ├── processed/                # Extracted CSVs and results
 │   └── models/                   # Trained BERT models
 │
-├── notebooks/                    # Jupyter notebooks (legacy)
+├── first_iteration/              # First-iteration notebooks (legacy)
 ├── scripts/
 │   ├── pipeline_examples.py      # Usage examples (NEW)
 │   └── __init__.py
@@ -300,7 +300,7 @@ analyzer = BERTQuestionAnalyzer(model_name='bert-large-uncased')
 - **Input PDFs**: `data/raw/` (e.g., `Primer.pdf`)
 - **Processed Results**: `data/processed/analyzed_*.csv`
 - **Trained Models**: `data/models/bert_model/`
-- **Notebooks (legacy)**: `notebooks/`
+- **First iteration (legacy notebooks)**: `first_iteration/`
 
 ## Dependencies
 
@@ -323,7 +323,7 @@ Key packages:
 For issues or questions, refer to:
 - [scripts/pipeline_examples.py](scripts/pipeline_examples.py) - Usage examples
 - [STRUCTURE.md](STRUCTURE.md) - Project structure
-- Jupyter notebooks in `notebooks/` - Original analysis
+- Jupyter notebooks in `first_iteration/` - Original analysis
 
 ## Next Steps
 

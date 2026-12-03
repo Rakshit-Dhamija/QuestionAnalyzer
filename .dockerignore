@@ -1,0 +1,14 @@
+# Keep the Docker build context small and avoid copying local/OS-specific files
+.git
+.gitignore
+.venv
+.idea
+.devcontainer
+.freebuff
+.screenshots
+screenshots
+ocr_scans
+app.zip
+__pycache__/
+*.pyc
+data/cache
